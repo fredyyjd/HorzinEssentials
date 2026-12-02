@@ -1,0 +1,14 @@
+# HorzinEssentials Config
+
+# Max homes for regular players (ops get unlimited)
+max-homes-default: 1
+
+# Max homes for players with horzin.home.multiple
+max-homes-vip: 5
+
+# Seconds before a TPA request expires
+tpa-expire-seconds: 30
+
+# Seconds of warmup before teleport fires (0 = instant)
+tpa-warmup-seconds: 3
+home-warmup-seconds: 3

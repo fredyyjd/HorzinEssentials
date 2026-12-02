@@ -1,0 +1,41 @@
+name: HorzinEssentials
+version: 1.0.0
+main: net.horzin.essentials.HorzinEssentials
+api-version: '1.21'
+description: Homes and TPA for Horzin SMP
+authors: [Horzin]
+
+commands:
+  home:
+    description: Teleport to a saved home
+    usage: /home [name]
+  sethome:
+    description: Save your current location as a home
+    usage: /sethome <name>
+  delhome:
+    description: Delete a saved home
+    usage: /delhome <name>
+  homes:
+    description: List all your homes
+    usage: /homes
+  tpa:
+    description: Request to teleport to a player
+    usage: /tpa <player>
+  tpahere:
+    description: Request a player to teleport to you
+    usage: /tpahere <player>
+  tpaccept:
+    description: Accept a TPA request
+    usage: /tpaccept
+  tpdeny:
+    description: Deny a TPA request
+    usage: /tpdeny
+
+permissions:
+  horzin.home:
+    default: true
+  horzin.home.multiple:
+    default: op
+    description: Allow more than 1 home (default limit is 1 for non-op)
+  horzin.tpa:
+    default: true
